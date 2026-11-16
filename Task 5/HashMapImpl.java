@@ -23,6 +23,7 @@ public class HashMapImpl<V> implements HashMap<String, V> {
             table.add(null); //god it so stupid honestly, but I kinda dont know any idea that doesnt crash program.
             //Maybe I just dumb
             //Perhaps if we try call something that doesnt exist try catch error like in c++ and just put null in cell null?
+            //collection n-coppies
         }
     }
 
@@ -93,3 +94,6 @@ public class HashMapImpl<V> implements HashMap<String, V> {
         }
         return null;
     }}
+//delete N^2
+// переделай delete через iterator
+// 20-27

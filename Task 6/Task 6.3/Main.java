@@ -1,14 +1,13 @@
-
-import java.io.IOException;
-import java.nio.file.Path;
+import java.util.Locale;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        try {
-            LisSolver.solve(Path.of("lis-input.txt"), Path.of("lis-output.txt"));
-        } catch (IOException e) {
-            System.err.println("Ошибка работы с файлами: " + e.getMessage());
-        }
+        Scanner sc = new Scanner(System.in).useLocale(Locale.US);
+        double a = sc.nextDouble();
+
+        double x = EquationSolver.solve(a);
+
+        System.out.println(String.format(Locale.US, "%.6f", x));
     }
 }
- 

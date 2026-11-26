@@ -10,10 +10,10 @@ public class EquationSolver {
         double minimum = 1.0;
         double maximum = Math.max(1.0, a);
         //Minimum in both ^
-        while (maximum - minimum > ReqiaredAccuracy) {
+        while (maximum - minimum > ReqiaredAccuracy) { //double ограничен.
             double middle = (minimum + maximum) / 2.0;
             if (f(middle) < a) {
-                minimum = middle;
+                minimum = middle; // корень праве мидл
             } else {
                 maximum = middle;
             }

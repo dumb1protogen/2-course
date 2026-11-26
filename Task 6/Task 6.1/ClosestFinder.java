@@ -1,8 +1,7 @@
 public class ClosestFinder {
     private final int[] array;
     public ClosestFinder(int[] array) {
-        this.array = array;
-    }
+        this.array = array;    }
     public String solve(int[] queries) { //Loop that initiate search
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < queries.length; i++) {
